@@ -1,0 +1,29 @@
+img{
+    padding: 5px;
+    height: 200px;
+    width: 150px;
+    border-radius: 30%;
+    border: 2px solid green;
+}
+img:hover{
+     background: rgb(247, 203, 6);
+}
+h2{
+    text-align: center;
+    color: rgb(107, 72, 7);
+    background-color: black;
+    text-align: left;
+    text-shadow: blue;
+}
+
+h2:hover{
+    background-color: rgb(92, 173, 11);
+}
+
+p{
+    text-align: justify;
+    color: rgb(3, 97, 19);
+}
+ul{
+    line-height: 50px;
+}
